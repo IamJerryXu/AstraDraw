@@ -40,7 +40,7 @@
 
 把本地路径交给 Astra 就好，不需要公开上传。没有自己的库，也可以从下面的素材开始；有愿意分享的组件，欢迎一起攒～
 
-📎 **[打开我们的绘图素材库 ↗](https://1drv.ms/p/c/bd7539b4ad7affa6/IQBPrC-ypuGiQr7ztoId3BOCAQiWo0fmrUZCAro9emryfV8?e=Z4KcdQ)** · 在线共编 · 可下载 PPTX
+📎 **[打开我们的绘图素材库 ↗](https://1drv.ms/p/c/d9f3d8c730420018/IQAU6rD8WM-ZTaLZpI1pFu5hAR8pRoyQamPx_g2GsAlMZdg?e=FjYnxI)** · 137 页标注版 · OneDrive 在线共编 · 可下载 PPTX
 
 我把自己攒的参考 PPT 开放出来了，先抛砖引玉～**大家都可以编辑**，有更好看的图、配色、布局或小组件，欢迎直接添进去，让这本素材库越攒越好看。如果你在里面认出了自己的图——老师好，拜师申请先递上了 🙇
 
